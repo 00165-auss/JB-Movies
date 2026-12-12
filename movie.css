@@ -1,0 +1,31 @@
+.back { display: inline-block; margin-bottom: 24px; color: var(--muted); text-decoration: none; }
+.back:hover { color: var(--text); }
+
+.detail { display: flex; gap: 36px; flex-wrap: wrap; margin-bottom: 50px; }
+.detail .big-poster {
+  width: 300px; height: 440px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center; font-size: 7rem;
+  flex-shrink: 0;
+}
+.detail .text { flex: 1; min-width: 260px; }
+.detail h1 { font-size: 2.4rem; margin-bottom: 12px; }
+.tags { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; color: var(--muted); }
+.tag { background: var(--card); border: 1px solid #333; padding: 4px 14px; border-radius: 16px; font-size: .9rem; }
+.tag.red { background: var(--red); border-color: var(--red); color: #fff; }
+.detail h3 { margin: 22px 0 8px; }
+.detail p { color: var(--muted); line-height: 1.6; }
+.cast { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+.btn-outline {
+  display: inline-block; padding: 12px 28px; border-radius: 6px; font-weight: 600;
+  border: 1px solid #444; color: var(--text); background: transparent; cursor: pointer; font-size: 1rem;
+}
+.btn-outline:hover { border-color: var(--red); }
+.actions .btn { border: none; cursor: pointer; font-size: 1rem; }
+
+#related-wrap h2 { margin-bottom: 20px; font-size: 1.6rem; border-left: 4px solid var(--red); padding-left: 12px; }
+a.card { color: inherit; text-decoration: none; display: block; }
+
+@media (max-width: 700px) {
+  .detail .big-poster { width: 100%; height: 300px; }
+}

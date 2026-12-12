@@ -1,0 +1,27 @@
+// Shared movie list used by the home page and the movie details page.
+const movies = [
+  { id: 1, title: "Midnight Whispers", category: "Horror", year: 2024, rating: 7.8, duration: "1h 52m", emoji: "👻", color: "#3a0d14",
+    plot: "A family moves into an old house where voices only speak after midnight.", cast: ["Anna Cole", "Mark Reed", "Lily Stone"] },
+  { id: 2, title: "The Last Cabin", category: "Horror", year: 2023, rating: 7.2, duration: "1h 40m", emoji: "🪓", color: "#2a1018",
+    plot: "Five friends rent a remote cabin and realize they are not alone in the woods.", cast: ["Tom Hale", "Eva Brooks", "Sam Ortiz"] },
+  { id: 3, title: "Dark Hollow", category: "Horror", year: 2025, rating: 8.1, duration: "2h 05m", emoji: "🕯️", color: "#24122b",
+    plot: "A detective investigates disappearances in a town that fears the dark.", cast: ["Nora Webb", "Paul Grant", "Ivy Chen"] },
+  { id: 4, title: "Crimson Night", category: "Horror", year: 2022, rating: 6.9, duration: "1h 38m", emoji: "🦇", color: "#4a0a12",
+    plot: "When the red moon rises, an ancient curse wakes up in the city.", cast: ["Leo Marsh", "Zoe Knight", "Dan Frost"] },
+  { id: 5, title: "Fast Lane", category: "Action", year: 2024, rating: 7.5, duration: "2h 02m", emoji: "🏎️", color: "#102a43",
+    plot: "A retired racer is pulled back for one last impossible race across the country.", cast: ["Jack Rivera", "Mia Torres", "Ben Ford"] },
+  { id: 6, title: "Iron Fist City", category: "Action", year: 2023, rating: 7.0, duration: "1h 58m", emoji: "💥", color: "#3b2a10",
+    plot: "A former fighter takes on a crime syndicate that controls his neighborhood.", cast: ["Marcus Dean", "Kate Lowe", "Ray Cruz"] },
+  { id: 7, title: "Laugh Out Loud", category: "Comedy", year: 2025, rating: 7.4, duration: "1h 35m", emoji: "😂", color: "#2b3a10",
+    plot: "Three struggling comedians compete for one big stage break.", cast: ["Sam Perry", "Joy Adams", "Rick Lane"] },
+  { id: 8, title: "Wedding Crashers Club", category: "Comedy", year: 2022, rating: 6.8, duration: "1h 42m", emoji: "🎉", color: "#3a1a30",
+    plot: "Two friends crash weddings for free food until one of them falls for the bride's sister.", cast: ["Chris Bell", "Amy Fox", "Tony Vega"] },
+  { id: 9, title: "Broken Promises", category: "Drama", year: 2024, rating: 8.3, duration: "2h 15m", emoji: "🎭", color: "#1a2a3a",
+    plot: "Two brothers meet again after ten years to settle what tore their family apart.", cast: ["Daniel Moore", "Grace Liu", "Henry Cole"] },
+  { id: 10, title: "Home Again", category: "Drama", year: 2023, rating: 7.9, duration: "1h 55m", emoji: "🏠", color: "#2a2a1a",
+    plot: "A woman returns to her childhood village and finds that nothing, and everyone, has changed.", cast: ["Ruth Mills", "Adam Cruz", "Tess Ray"] },
+  { id: 11, title: "Beyond Orion", category: "Sci-Fi", year: 2025, rating: 8.0, duration: "2h 20m", emoji: "🚀", color: "#0d2a3a",
+    plot: "A crew travels past the edge of the galaxy to find a signal that should not exist.", cast: ["Kai Morgan", "Sara Voss", "Omar Reyes"] },
+  { id: 12, title: "Neon Machine", category: "Sci-Fi", year: 2024, rating: 7.6, duration: "1h 59m", emoji: "🤖", color: "#1a0d3a",
+    plot: "In a neon-lit city, a repair robot starts to question its programming.", cast: ["Iris Zhang", "Cole Baker", "Nina Park"] }
+];

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JB Movies - Games</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="games.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">JB<span>Movies</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="index.html#movies">Movies</a>
+      <a href="games.html">Games</a>
+    </nav>
+  </header>
+
+  <section class="section game-wrap">
+    <h2>Guess the Movie</h2>
+    <p class="subtitle">Can you guess the movie from the emojis?</p>
+
+    <div class="game-box">
+      <div class="scoreboard">
+        <span>Question: <b id="qnum">1</b>/<b id="qtotal">0</b></span>
+        <span>Score: <b id="score">0</b></span>
+      </div>
+
+      <div class="emoji-clue" id="clue"></div>
+      <div class="options" id="options"></div>
+      <p id="feedback" class="feedback"></p>
+
+      <button class="btn" id="next" hidden>Next</button>
+
+      <div id="result" class="result" hidden>
+        <h3>Game over!</h3>
+        <p id="final"></p>
+        <button class="btn" id="restart">Play Again</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> JB Movies. All rights reserved.</p>
+  </footer>
+
+  <script src="games.js"></script>
+</body>
+</html>
